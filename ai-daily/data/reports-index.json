@@ -1,0 +1,29 @@
+{
+  "reports": [
+    {
+      "date": "2026-07-22",
+      "title": "AI 行业日报",
+      "total": 38,
+      "hot": 7,
+      "domestic": 17,
+      "international": 21,
+      "categories": {
+        "product": 6,
+        "tech": 7,
+        "industry": 7,
+        "capital": 4,
+        "academic": 4,
+        "github": 5,
+        "video": 5
+      },
+      "file": "../reports/2026-07-22.html",
+      "headlines": [
+        "谷歌发布 Gemini 3.6 Flash 等三款新模型，加码智能体与网络安全",
+        "Meta 发布 Muse Spark 1.1，扎克伯格三年首度发帖力推",
+        "月之暗面 Kimi K3 发布，开源权重逼近前沿",
+        "英伟达 Vera CPU 详解：首款自研核心，专为智能体 AI 优化"
+      ]
+    }
+  ],
+  "updated": "2026-07-22T11:57:59"
+}
